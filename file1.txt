@@ -2,15 +2,19 @@ This is file1 content.
 
 Quyenpt - aptech
 Thầy long đẹp gái 
-abc
-OMG
 
-This is file1 content
+This is file1 content 
+
+# NGHỈ TẾT DƯƠNG
+
 Thân gửi các bạn Học viên,
 Phòng Đào tạo thông báo lịch nghỉ Tết Dương lịch năm 2027 như sau:
-Thời gian nghỉ: 03 ngày, từ Thứ Sáu (01/01/2027) đến hết Chủ nhật (03/01/2027).
-Thời gian học tập trở lại: Thứ Hai (04/01/2027) (theo TKB của từng lớp)
+
+    Thời gian nghỉ: 03 ngày, từ Thứ Sáu (01/01/2027) đến hết Chủ nhật (03/01/2027).
+    Thời gian học tập trở lại: Thứ Hai (04/01/2027) (theo TKB của từng lớp)
+
 Chúc các bạn và gia đình có kỳ nghỉ lễ vui vẻ, an toàn và ý nghĩa!
+<<<<<<< HEAD
  Trân trọng,hjghghhig
 dat dep trai
 this is file1 from Nguyen Hoang Vu
@@ -20,3 +24,11 @@ Chúc thầy Long đẹp trai, mạnh khỏe
 siuuuuuuuu
 
 Heloooo
+
+ Trân trọng,
+ nam gay
+ goat ronaldo
+f449e2235e6130c8e13bdbcc5ed8574d24421b0f
+
+
+Hello from vu

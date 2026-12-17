@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 dat dep trai
+=======
+this is file1 from Nguyen Hoang Vu
+>>>>>>> d2c3f66f6045764f549f31d2f30fc73cb8ff0bfc
